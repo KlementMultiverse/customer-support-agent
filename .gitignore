@@ -38,6 +38,11 @@ CLAUDE.md
 # Project-specific
 PROJECT_SUMMARY.txt
 
+# Observability (Level 1.2)
+*.log
+*_report.json
+logs/
+
 # OS
 .DS_Store
 Thumbs.db

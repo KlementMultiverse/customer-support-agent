@@ -4,9 +4,10 @@
 
 An intelligent customer support agent that learns, reasons, and takes actions using real tools and a database.
 
-![Tests](https://img.shields.io/badge/tests-29%20passing-brightgreen)
+![Tests](https://img.shields.io/badge/tests-69%20passing-brightgreen)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o--mini-orange)
+![Level](https://img.shields.io/badge/level-1.2-blue)
 
 ---
 
@@ -32,6 +33,37 @@ Agent: [Checks database] → "Your order has shipped! Tracking: 1Z999..."
 
 You: My package arrived damaged
 Agent: [Creates ticket] → "I've created ticket TKT-1001 for our team..."
+```
+
+---
+
+## NEW: Level 1.2 - Observability & Guardrails
+
+**Production-ready features added:**
+
+### Observability
+- **Structured JSON Logging** - Track every conversation, tool call, and error
+- **Real-time Metrics** - Monitor conversations, costs, response times
+- **Dashboard** - Beautiful CLI dashboard showing agent performance
+- **Reports** - Export metrics to JSON for analysis
+
+### Guardrails
+- **Input Validation** - Length limits, profanity detection, SQL injection prevention
+- **Output Filtering** - Automatic PII masking (emails, phones, SSNs, credit cards)
+- **Rate Limiting** - Prevent abuse with per-user request limits
+- **Cost Controls** - Per-user budget enforcement
+
+**New CLI Commands:**
+```bash
+/dashboard  - Show observability dashboard
+/status     - View your rate limits and budget
+/report     - Save metrics report to JSON
+```
+
+**Try it:**
+```bash
+python agent.py
+/dashboard  # See the magic!
 ```
 
 ---
