@@ -1,0 +1,43 @@
+# Environment variables (contains API keys - NEVER commit!)
+.env
+
+# Database file (contains data - regenerated automatically)
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude Code context (internal use only)
+CLAUDE.md
+
+# Project-specific
+PROJECT_SUMMARY.txt
+
+# OS
+.DS_Store
+Thumbs.db
